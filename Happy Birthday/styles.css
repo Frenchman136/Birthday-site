@@ -1,0 +1,103 @@
+body {
+    font-family: "Happy Monkey", system-ui;
+    text-align: center;
+    background: linear-gradient(#a2d2ff, #EFB0C9);
+    color: #ffffff;
+}
+
+h1, h2, h3, h4 {
+    text-shadow: 0px 0px 1px black;
+}
+
+#bday-age {
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 10px 0 10px 0;
+}
+
+#bday-date {
+    background: #EFB0C9;
+    padding: 5px 10px;
+    border-radius: 5px;
+    margin: 0;
+}
+
+#nick {
+    width: 150px;
+    border-radius: 50%;
+    border: solid 5px #EFB0C9;
+}
+
+#header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.gift-section {
+    margin-top: 50px;
+}
+
+.gift-cover {
+    margin: 0 auto;
+    width: 400px;
+    height: 400px;
+    border: 6px solid white;
+    border-radius: 10px;
+    margin-top: 20px;
+    background-image: url("images/gift-cover.jpg");
+    background-size: cover;
+}
+
+#gift-cover1:hover {
+    background-image: url("images/happy.gif");
+}
+
+#gift-cover2:hover {
+    background-image: url("images/hot.gif");
+}
+
+#gift-cover3:hover {
+    background-image: url("images/genius.gif");
+}
+
+#gift-cover4:hover {
+    background-image: url("images/badass.gif");
+}
+
+#gift-cover5 {
+    height: 200px;
+}
+
+#gift-cover5:hover {
+    background-image: url("images/cheers.gif");
+}
+
+.gift-title {
+    margin-bottom: 10px;
+}
+
+.gift-hint {
+    margin: 0;
+}
+
+footer {
+    margin-top: 50px;
+    font-style: italic;
+}
+
+footer a {
+    margin: 0;
+    text-decoration: none;
+    color: #ffffff;
+    text-shadow: 0px 0px 1px black;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+footer p {
+    margin: 0;
+}
